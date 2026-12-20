@@ -245,8 +245,8 @@ Organised a 24-hour national hackathon, managing planning, sponsorship and logis
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/Madhusmita9015?label=Followers&style=for-the-badge&color=a65a9a&labelColor=1b1424" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/Madhusmita9015?affiliations=OWNER&label=Stars&style=for-the-badge&color=d98ac2&labelColor=1b1424" alt="GitHub stars" />
-  <img src="https://img.shields.io/github/last-commit/Madhusmita9015/Madhusmita9015?label=Last%20profile%20update&style=for-the-badge&color=f2c6e8&labelColor=1b1424" alt="Last profile update" />
+  <img src="https://img.shields.io/github/stars/Madhusmita9015/speak-bridge?label=SpeakBridge%20stars&style=for-the-badge&color=d98ac2&labelColor=1b1424" alt="SpeakBridge stars" />
+  <img src="https://img.shields.io/github/stars/Madhusmita9015/Symphonie?label=Symphonie%20stars&style=for-the-badge&color=f2c6e8&labelColor=1b1424" alt="Symphonie stars" />
 </p>
 
 <br/>
