@@ -230,7 +230,11 @@ Organised a 24-hour national hackathon, managing planning, sponsorship and logis
 <br/>
 
 <!-- Needs .github/workflows/snake.yml. The image appears after the first run. -->
-<img src="https://raw.githubusercontent.com/Madhusmita9015/Madhusmita9015/output/github-snake.svg" width="100%" alt="contribution snake" />
+<img
+  src="https://raw.githubusercontent.com/Madhusmita9015/Madhusmita9015/refs/heads/output/github-snake.svg"
+  width="100%"
+  alt="GitHub contribution snake"
+/>
 
 </div>
 
