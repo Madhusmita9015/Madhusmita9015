@@ -159,7 +159,7 @@ Creativity shapes how I think, communicate and solve problems.
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="./assets/fashion.jpg" width="100%" alt="model walking down a lit runway" />
+<img src="./assets/Fashion.jpg" width="100%" alt="model walking down a lit runway" />
 <br/><b>Fashion Club</b><br/>
 <sub>Part of my university's fashion club, where we did fashion walks (ramp walks).</sub>
 </td>
