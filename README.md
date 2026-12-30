@@ -6,7 +6,7 @@
 
 </div>
 
-# > About
+# | About
 
 Final-year B.Tech Computer Science student with professional experience as an **AI Developer at Excellent Facets**, where I built AI-powered automation applications and Python backend services for enterprise operations.
 
