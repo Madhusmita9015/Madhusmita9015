@@ -4,19 +4,9 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Madhusmita - AI Engineer and Software Developer" />
 
-<a href="https://github.com/Madhusmita9015">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=C4B5FD&center=true&vCenter=true&repeat=true&width=780&height=50&lines=AI+Engineer+%7C+Software+Developer;LLM+Integration+%C2%B7+RAG+%C2%B7+Computer+Vision;Building+systems%2C+stories+and+impact;Technology+for+sustainable+development;Final-year+B.Tech+CSE+%C2%B7+General+Secretary%2C+IEEE+Student+Branch" alt="typing" />
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Jaipur%2C_India-1e1b4b?style=for-the-badge&logo=googlemaps&logoColor=c4b5fd" alt="location" />
-<img src="https://img.shields.io/badge/Open_to-AI_Engineer_%26_SDE_roles-1e1b4b?style=for-the-badge&logo=target&logoColor=5eead4" alt="open to work" />
-<img src="https://komarev.com/ghpvc/?username=Madhusmita9015&label=PROFILE+VIEWS&style=for-the-badge&color=7c3aed&labelColor=1e1b4b" alt="views" />
-
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+# About
 
 ## About
 
