@@ -8,9 +8,9 @@
 
 # | About
 
-Final-year B.Tech Computer Science student with professional experience as an **AI Developer at Excellent Facets**, where I built AI-powered automation applications and Python backend services for enterprise operations.
+Final-year B.Tech Computer Science student who enjoys building **AI-powered software** that is useful, reliable and easy to use.
 
-I work with **Python, FastAPI and REST APIs**, with hands-on experience in **LLM integration, RAG, Generative AI, Computer Vision** and end-to-end full-stack development. I'm drawn to human-centered technology and to work that contributes to **sustainable development**, and I'm seeking **AI Engineer** and **Software Developer** roles.
+I work with **Python, FastAPI and REST APIs**, with hands-on experience in **Machine Learning, LLM integration, RAG, Computer Vision** and full-stack development. I care about **human-centered technology** and **sustainable development**, and I'm seeking **AI Engineer** and **Software Developer** roles.
 
 <table>
 <tr>
@@ -31,7 +31,6 @@ I work with **Python, FastAPI and REST APIs**, with hands-on experience in **LLM
 </table>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
-
 ## How I Build AI Systems
 
 <div align="center">
